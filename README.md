@@ -11,7 +11,9 @@ A from-scratch implementation of `printf(3)`, packaged as a static library. It p
 
 ```sh
 make          # builds libftprintf.a
-make clean | fclean | re
+make clean    # removes object files
+make fclean   # removes object files and libftprintf.a
+make re       # rebuilds from scratch
 ```
 
 ```c
