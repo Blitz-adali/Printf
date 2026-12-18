@@ -65,4 +65,4 @@ Each handler returns the count it wrote, so the dispatcher just sums them. Numbe
 
 ## AI usage
 
-AI tools were used only to help structure this README. The source code was implemented, tested and validated manually.
+The original implementation was written manually. Subsequent maintenance fixes and regression tests were assisted by AI and validated with the commands in the test files.
