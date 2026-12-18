@@ -19,7 +19,7 @@ int	ft_format(va_list ap, char c)
 	if (c == 's')
 		return (ft_printf_str(va_arg(ap, char *)));
 	if (c == 'p')
-		return (ft_printf_ptr(va_arg(ap, unsigned long long)));
+		return (ft_printf_ptr((unsigned long long)va_arg(ap, void *)));
 	if (c == 'd' || c == 'i')
 		return (ft_printf_nbr(va_arg(ap, int)));
 	if (c == 'u')
